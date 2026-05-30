@@ -1,12 +1,9 @@
-# The Nicolas Jones Group Website
+TNJG Website Deployment Files
 
-Static HTML site ready for GitHub + Vercel deployment.
+Upload the CONTENTS of this folder to the existing GitHub repository connected to Vercel.
+Do not upload this ZIP file as a single file.
 
-## Important
-Upload the files in this folder to the ROOT of your GitHub repository.
-
-The repository should look like this:
-
+Files included:
 - index.html
 - about.html
 - rise.html
@@ -16,10 +13,10 @@ The repository should look like this:
 - book.html
 - vercel.json
 
-Do not upload this whole folder as a folder inside the repo unless you set that folder as the Root Directory in Vercel.
-
-## Vercel Settings
-Framework Preset: Other
-Build Command: leave blank
-Output Directory: ./
-Install Command: leave blank
+Update flow:
+1. Unzip this folder.
+2. Open your existing GitHub repository.
+3. Upload these files into the repository root.
+4. Allow GitHub to replace the existing files with the same names.
+5. Commit changes to the main branch.
+6. Vercel will automatically redeploy the connected project.
