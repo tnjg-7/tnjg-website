@@ -21,9 +21,9 @@ Update flow:
 5. Commit changes to the main branch.
 6. Vercel will automatically redeploy the connected project.
 
-
-VERCEL WEB ANALYTICS ADDED
+VERCEL WEB ANALYTICS INCLUDED
 - The Vercel Web Analytics script has been inserted into each HTML file before </head>.
-- Upload/commit these files to the existing GitHub repo.
-- Vercel will redeploy automatically.
 - After deployment, visit the live site and refresh the Vercel Analytics dashboard.
+
+NOTE
+- No updated rise.html file was provided in this latest batch, so this package uses the existing rise.html from the active site files and adds the analytics script to it.
