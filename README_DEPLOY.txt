@@ -12,6 +12,10 @@ Files included:
 - shop.html
 - book.html
 - vercel.json
+- rise-cover.png   <-- IMAGE (R.I.S.E. book cover used on shop.html)
+                       Must go in the repo ROOT, same level as shop.html.
+                       shop.html loads it as src="rise-cover.png", so it
+                       will not display if it ends up inside a subfolder.
 
 Update flow:
 1. Unzip this folder.
